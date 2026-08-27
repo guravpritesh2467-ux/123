@@ -1,0 +1,6 @@
+{
+  "name": "Adornify — Luxury Beauty & Jewellery Marketplace",
+  "description": "A premium beauty service booking and jewellery marketplace featuring professional makeup bookings, custom jewellery design studio, ready-made luxury shopping, and partner dashboards.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
